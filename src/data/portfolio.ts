@@ -81,6 +81,8 @@ export interface LanguageItem {
   level: string;
 }
 
+const publicAsset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+
 export interface CapabilityDomain {
   index: string;
   title: string;
@@ -240,8 +242,8 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     pipeline: ['Input Images', 'OpenCLIP + DINOv2', 'Fusion Head', 'LDA Analysis', 'HF Space'],
     repoUrl: 'https://github.com/Nathan00yiu/vision-language-fusion',
     featured: true,
-    previewPoster: '/videos/vision-language-fusion-poster.webp',
-    previewVideo: '/videos/vision-language-fusion.mp4',
+    previewPoster: publicAsset('videos/vision-language-fusion-poster.webp'),
+    previewVideo: publicAsset('videos/vision-language-fusion.mp4'),
     schematicTheme: 'vision',
   },
   {
@@ -275,7 +277,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     demoUrl: 'https://nathan00yiu.github.io/Jobsdb_fulldata_category/',
     demoLabel: 'Live dashboard',
     featured: true,
-    previewImage: '/previews/jobsdb-hk.png',
+    previewImage: publicAsset('previews/jobsdb-hk.png'),
     schematicTheme: 'data',
   },
 ];
@@ -323,7 +325,7 @@ export const LIVE_DEMO_PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/Nathan00yiu/mobile_datastorage_chatroom',
     demoUrl: 'https://nathan00yiu.github.io/mobile_datastorage_chatroom/',
     demoLabel: 'Live vault app',
-    previewImage: '/previews/self-chat-vault.png',
+    previewImage: publicAsset('previews/self-chat-vault.png'),
     schematicTheme: 'data',
   },
   {
@@ -356,7 +358,7 @@ export const LIVE_DEMO_PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/Nathan00yiu/citation_AI_agent',
     demoUrl: 'https://nathan00yiu.github.io/citation_AI_agent/',
     demoLabel: 'Live web UI',
-    previewImage: '/previews/cite-audit.png',
+    previewImage: publicAsset('previews/cite-audit.png'),
     schematicTheme: 'audit',
   },
   {
@@ -387,8 +389,8 @@ export const LIVE_DEMO_PROJECTS: ProjectItem[] = [
     ],
     pipeline: ['GLB Assets', 'Three.js Scene', 'Combat & AI', 'Browser Save'],
     repoUrl: 'https://github.com/Nathan00yiu/3dmodel_develop',
-    previewPoster: '/videos/shadow-citadel-poster.webp',
-    previewVideo: '/videos/shadow-citadel.mp4',
+    previewPoster: publicAsset('videos/shadow-citadel-poster.webp'),
+    previewVideo: publicAsset('videos/shadow-citadel.mp4'),
     schematicTheme: 'rpg',
   },
   {
@@ -421,7 +423,7 @@ export const LIVE_DEMO_PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/Nathan00yiu/guitar-chord-trainer_v1',
     demoUrl: 'https://nathan00yiu.github.io/guitar-chord-trainer_v1/',
     demoLabel: 'Live app',
-    previewImage: '/previews/fretboard-studio.png',
+    previewImage: publicAsset('previews/fretboard-studio.png'),
     schematicTheme: 'audio',
   },
   {
@@ -454,7 +456,7 @@ export const LIVE_DEMO_PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/Nathan00yiu/ledgerflowv2',
     demoUrl: 'https://nathan00yiu.github.io/ledgerflowv2/',
     demoLabel: 'Live app',
-    previewImage: '/previews/ledgerflow.png',
+    previewImage: publicAsset('previews/ledgerflow.png'),
     schematicTheme: 'finance',
   },
   {
@@ -487,7 +489,7 @@ export const LIVE_DEMO_PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/Nathan00yiu/Runlog_app',
     demoUrl: 'https://nathan00yiu.github.io/Runlog_app/',
     demoLabel: 'Live app',
-    previewImage: '/previews/runlog.png',
+    previewImage: publicAsset('previews/runlog.png'),
     schematicTheme: 'map',
   },
   {
@@ -519,7 +521,7 @@ export const LIVE_DEMO_PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/Nathan00yiu/Gymlog_app',
     demoUrl: 'https://nathan00yiu.github.io/Gymlog_app/',
     demoLabel: 'Live app',
-    previewImage: '/previews/bluepeak-gymlog.png',
+    previewImage: publicAsset('previews/bluepeak-gymlog.png'),
     schematicTheme: 'gym',
   },
 ];

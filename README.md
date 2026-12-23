@@ -1,5 +1,7 @@
 # Nathan Lam — Personal Portfolio
 
+**Live Site:** https://nathan00yiu.github.io/myprofolov3/
+
 Personal engineering portfolio for **Nathan Lam** (AI Engineer & Research Assistant at Hong Kong Metropolitan University), built with React 19, TypeScript, Vite 6, and `motion/react`.
 
 The site documents **13 public repositories** across multimodal vision-language AI, client-side SQLite analytics, offline browser apps, 3D WebGL, and AVR microcontroller firmware.
@@ -32,6 +34,7 @@ The interface follows a **Dark Cinema / Archival Light** polarity rhythm (`Laten
 ├── index.html                      # Document metadata and SVG favicon links
 ├── package.json                    # Scripts and dependencies
 ├── public/
+│   ├── cv/                         # One-page A4 HK CV (HTML source + print-ready PDF)
 │   ├── favicon.svg                 # Custom NL monogram favicon
 │   ├── previews/                   # 7 verified 1280x800 live GitHub Pages captures
 │   └── videos/                     # 2 muted HappyWan MP4 loops + WebP posters

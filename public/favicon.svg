@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13171e" />
+      <stop offset="100%" stop-color="#07080a" />
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e6eaef" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#20c997" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#e6eaef" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Anodized obsidian rounded tile -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#232832" stroke-width="2" />
+
+  <!-- Top machined specular hairline -->
+  <line x1="14" y1="3" x2="50" y2="3" stroke="url(#rim)" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Geometric NL monogram (crisp at 16x16) -->
+  <path
+    d="M15 44V20h5.4l10.2 15.2V20H36v24h-5.2L20.4 28.6V44H15zm25.5 0V20h5.5v19.2h9.5V44h-15z"
+    fill="#f3f5f7"
+  />
+
+  <!-- Signature Calibration Vermilion precision dot -->
+  <circle cx="51" cy="14" r="4.2" fill="#ff5436" />
+</svg>

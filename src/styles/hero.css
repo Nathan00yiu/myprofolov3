@@ -1,0 +1,870 @@
+/* ==========================================================================
+   Site Navigation — Whisper-Quiet 52px Translucent Precision Bar
+   ========================================================================== */
+
+.site-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: var(--nav-height);
+  background: rgba(7, 8, 10, 0.78);
+  backdrop-filter: saturate(140%) blur(14px);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.site-nav__inner {
+  max-width: var(--container-max);
+  height: 100%;
+  margin-inline: auto;
+  padding-inline: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.site-nav__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  min-height: 44px;
+}
+
+.site-nav__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--signal-vermilion-dark);
+  flex-shrink: 0;
+}
+
+.site-nav__name {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink-dark);
+}
+
+.site-nav__meta {
+  display: none;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--ink-dark-subtle);
+  padding-left: 10px;
+  border-left: 1px solid var(--line-dark);
+}
+
+.site-nav__links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.site-nav__link {
+  display: none;
+  align-items: center;
+  min-height: 36px;
+  padding-inline: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-dark-muted);
+  text-decoration: none;
+  border-radius: var(--radius-pill);
+  transition: color 0.18s ease, background-color 0.18s ease;
+}
+
+.site-nav__link:hover {
+  color: var(--ink-dark);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.site-nav__link--muted {
+  color: var(--ink-dark-subtle);
+}
+
+.site-nav__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: var(--radius-pill);
+  background-color: var(--cta-dark-bg);
+  color: var(--cta-dark-ink);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.site-nav__cta:hover {
+  background-color: var(--cta-dark-bg-hover);
+}
+
+/* ==========================================================================
+   Hero — Non-Locking 175vh Sticky Choreography Stage (100svh Safe)
+   ========================================================================== */
+
+.hero-stage {
+  position: relative;
+  min-height: 175vh;
+  background-color: var(--bg-dark);
+  /* Subtle architectural radial vignette — strictly atmospheric, zero neon bleed */
+  background-image: radial-gradient(
+    ellipse 70% 42% at 50% 8%,
+    rgba(230, 234, 239, 0.045) 0%,
+    rgba(7, 8, 10, 0) 70%
+  );
+}
+
+.hero-stage--static {
+  min-height: auto;
+}
+
+.hero-sticky {
+  position: sticky;
+  top: 0;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: calc(var(--nav-height) + 12px);
+  padding-bottom: 14px;
+}
+
+.hero-stage--static .hero-sticky {
+  position: relative;
+  min-height: auto;
+  padding-top: calc(var(--nav-height) + 32px);
+  padding-bottom: 48px;
+}
+
+.hero-wrap {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Header Cluster */
+.hero-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 780px;
+  margin-inline: auto;
+  will-change: transform, opacity;
+}
+
+.hero-eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 8px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-dark-muted);
+  margin-bottom: 10px;
+}
+
+.hero-eyebrow__id {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.hero-eyebrow__sep {
+  display: none;
+}
+
+.hero-eyebrow__role {
+  text-align: center;
+}
+
+.hero-eyebrow__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--signal-vermilion-dark);
+  flex-shrink: 0;
+}
+
+.hero-eyebrow__name {
+  color: var(--ink-dark);
+  font-weight: 600;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 5.1vw, 4.1rem);
+  line-height: 1.04;
+  font-weight: 600;
+  letter-spacing: -0.038em;
+  color: var(--ink-dark);
+  margin-bottom: 10px;
+}
+
+.hero-subhead {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 1.7vw, 1.26rem);
+  line-height: 1.35;
+  font-weight: 500;
+  letter-spacing: -0.018em;
+  background: var(--grad-spectral);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  max-width: 620px;
+  margin-bottom: 16px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+.pill--primary {
+  background-color: var(--cta-dark-bg);
+  color: var(--cta-dark-ink);
+}
+
+.pill--primary:hover {
+  background-color: var(--cta-dark-bg-hover);
+  transform: translateY(-1px);
+}
+
+.pill--outline {
+  border: 1px solid var(--line-dark-strong);
+  color: var(--ink-dark);
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.pill--outline:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.pill--ghost {
+  padding-inline: 12px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink-dark-muted);
+}
+
+.pill--ghost:hover {
+  color: var(--accent-jade-dark);
+}
+
+/* ==========================================================================
+   Machined "Latent Bench" Rim-Lit Instrument Frame
+   Strictly 1px top specular hairline — ZERO neon glow bleed
+   ========================================================================== */
+
+.bench-shell {
+  position: relative;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, #12151b 0%, #0b0d11 100%);
+  border: 1px solid var(--line-dark);
+  overflow: hidden;
+  will-change: transform, opacity;
+}
+
+/* Crisp 1px top machined specular highlight */
+.bench-shell__rim {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 4%,
+    rgba(230, 234, 239, 0.42) 26%,
+    rgba(46, 216, 167, 0.62) 50%,
+    rgba(230, 234, 239, 0.42) 74%,
+    transparent 96%
+  );
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Top Bezel: 4 Docked Verified Metrics (Always visible above the fold) */
+.bench-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-bottom: 1px solid var(--line-dark);
+  background-color: rgba(255, 255, 255, 0.015);
+}
+
+.bench-metric {
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-right: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.bench-metric:nth-child(2n) {
+  border-right: 0;
+}
+
+.bench-metric:nth-last-child(-n + 2) {
+  border-bottom: 0;
+}
+
+.bench-metric__value {
+  font-family: var(--font-mono);
+  font-size: clamp(1.02rem, 1.65vw, 1.28rem);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  color: var(--ink-dark);
+}
+
+.bench-metric__value--accent {
+  color: var(--accent-jade-dark);
+}
+
+.bench-metric__label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-dark);
+  line-height: 1.3;
+}
+
+.bench-metric__detail {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-dark-subtle);
+  line-height: 1.3;
+}
+
+/* Control Bar: Parallel Track Tabs + Scroll Sync Indicator */
+.bench-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line-dark);
+  background-color: rgba(4, 5, 7, 0.55);
+}
+
+.bench-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.bench-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-dark-muted);
+  transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.bench-tab:hover {
+  color: var(--ink-dark);
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.bench-tab--active {
+  color: var(--ink-dark);
+  background-color: rgba(255, 255, 255, 0.07);
+  border-color: var(--line-dark-strong);
+}
+
+.bench-tab__idx {
+  color: var(--ink-dark-subtle);
+}
+
+.bench-tab--active .bench-tab__idx {
+  color: var(--accent-jade-dark);
+}
+
+.bench-mode {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--ink-dark-subtle);
+}
+
+.bench-mode__sync {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line-dark-strong);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-dark-muted);
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+
+.bench-mode__sync:hover {
+  border-color: var(--accent-jade-dark);
+  color: var(--accent-jade-dark);
+}
+
+.bench-progress-track {
+  position: relative;
+  height: 2px;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.bench-progress-fill {
+  position: absolute;
+  inset: 0;
+  transform-origin: left center;
+  background: linear-gradient(90deg, rgba(230, 234, 239, 0.5) 0%, var(--accent-jade-dark) 100%);
+}
+
+/* Interior Viewport: Left Optical Curtain + Right Technical Readout */
+.bench-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.optical-pane {
+  position: relative;
+  min-height: 220px;
+  padding: 20px 20px 18px;
+  background: linear-gradient(180deg, #050608 0%, #090b0f 100%);
+  border-bottom: 1px solid var(--line-dark);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  overflow: hidden;
+}
+
+/* Hairline engineering reticle behind optical bars */
+.optical-pane__grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 36px 36px;
+  pointer-events: none;
+}
+
+.optical-pane__header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink-dark-muted);
+}
+
+.optical-pane__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.optical-pane__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent-jade-dark);
+}
+
+.optical-pane__repo {
+  color: var(--ink-dark-subtle);
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+
+/* Vertical Prismatic Light-Curtain Columns (PROLED materiality translated to data/vision telemetry) */
+.optical-curtain {
+  position: relative;
+  z-index: 1;
+  height: 118px;
+  display: grid;
+  grid-template-columns: repeat(16, minmax(0, 1fr));
+  align-items: end;
+  gap: 6px;
+  padding-inline: 2px;
+}
+
+.optical-bar-wrap {
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+}
+
+.optical-bar-rail {
+  position: absolute;
+  inset: 0;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.optical-bar {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-origin: bottom center;
+  border-radius: 3px 3px 1px 1px;
+  background: linear-gradient(
+    180deg,
+    rgba(243, 245, 247, 0.94) 0%,
+    rgba(198, 236, 224, 0.56) 24%,
+    rgba(32, 201, 151, 0.24) 68%,
+    rgba(16, 18, 22, 0.08) 100%
+  );
+  border-top: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+.optical-bar--peak {
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    rgba(46, 216, 167, 0.82) 28%,
+    rgba(32, 201, 151, 0.3) 72%,
+    rgba(16, 18, 22, 0.1) 100%
+  );
+}
+
+.optical-pane__footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line-dark);
+}
+
+.optical-pane__figure {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-dark);
+}
+
+.optical-pane__unit {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--accent-jade-dark);
+}
+
+/* Right Spec Sheet Pane */
+.spec-pane {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.spec-pane__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.12rem, 1.6vw, 1.35rem);
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink-dark);
+  margin-bottom: 6px;
+}
+
+.spec-pane__summary {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-dark-muted);
+  max-width: 56ch;
+}
+
+.spec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 14px;
+  padding-block: 12px;
+  border-top: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.spec-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.spec-row__term {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-dark-subtle);
+}
+
+.spec-row__val {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink-dark);
+}
+
+.spec-pane__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.spec-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.spec-tag {
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line-dark);
+  background-color: rgba(255, 255, 255, 0.02);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-dark-muted);
+}
+
+.spec-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent-jade-dark);
+  text-decoration: none;
+  transition: color 0.16s ease, transform 0.16s ease;
+}
+
+.spec-link:hover {
+  color: var(--ink-dark);
+}
+
+/* Subtle Scroll Cue underneath bench */
+.scroll-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  color: var(--ink-dark-subtle);
+}
+
+.scroll-hint__line {
+  width: 28px;
+  height: 1px;
+  background-color: var(--line-dark-strong);
+}
+
+/* ==========================================================================
+   Phase 2 Gate Seam — Previews the Archival Stone Hard Polarity Cut
+   ========================================================================== */
+
+.phase-gate {
+  background-color: var(--bg-light);
+  color: var(--ink-light);
+  border-top: 2px solid #ffffff;
+  padding-block: 36px;
+}
+
+.phase-gate__inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.phase-gate__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-jade-light);
+}
+
+.phase-gate__text {
+  font-size: 14px;
+  color: var(--ink-light-muted);
+  max-width: 62ch;
+}
+
+.phase-gate__meta {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-light);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (Mobile-first -> Laptop 1280/1440)
+   ========================================================================== */
+
+@media (min-width: 560px) {
+  .hero-eyebrow__sep {
+    display: inline;
+  }
+
+  .optical-pane__header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+}
+
+@media (min-width: 768px) {
+  .site-nav__meta {
+    display: inline;
+  }
+
+  .site-nav__link {
+    display: inline-flex;
+  }
+
+  .bench-metrics {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .bench-metric {
+    padding: 11px 18px;
+    border-bottom: 0;
+  }
+
+  .bench-metric:nth-child(2n) {
+    border-right: 1px solid var(--line-dark);
+  }
+
+  .bench-metric:last-child {
+    border-right: 0;
+  }
+
+  .bench-body {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
+  }
+
+  .optical-pane {
+    min-height: 256px;
+    padding: 20px 24px 18px;
+    border-bottom: 0;
+    border-right: 1px solid var(--line-dark);
+  }
+
+  .optical-curtain {
+    height: 146px;
+    gap: 8px;
+  }
+
+  .spec-pane {
+    padding: 20px 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-wrap {
+    gap: 18px;
+  }
+
+  .optical-curtain {
+    height: 158px;
+  }
+}
+
+@media (max-height: 820px) and (min-width: 768px) {
+  .hero-wrap {
+    gap: 16px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.1rem, 4.4vw, 3.6rem);
+    margin-bottom: 8px;
+  }
+
+  .hero-subhead {
+    margin-bottom: 14px;
+  }
+
+  .optical-pane {
+    min-height: 230px;
+    padding: 16px 20px;
+  }
+
+  .optical-curtain {
+    height: 124px;
+  }
+
+  .spec-pane {
+    padding: 16px 22px;
+    gap: 10px;
+  }
+}

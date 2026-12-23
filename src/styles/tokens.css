@@ -1,0 +1,146 @@
+/* ==========================================================================
+   Latent Bench — Agreed Design Loop Token System
+   Zero Apple hex plagiarism · Strict Dark Cinema / Archival Light Polarity
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-display: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Dark Cinema Polarity */
+  --bg-dark: #07080a;
+  --bg-dark-deep: #040507;
+  --surface-dark: #101216;
+  --surface-dark-elevated: #15181e;
+  --line-dark: rgba(255, 255, 255, 0.09);
+  --line-dark-strong: rgba(255, 255, 255, 0.18);
+  --ink-dark: #f3f5f7;
+  --ink-dark-muted: #939ca8;
+  --ink-dark-subtle: #69727e;
+
+  /* Archival Light Polarity (Warm Stone) */
+  --bg-light: #f3f2ee;
+  --surface-light: #ffffff;
+  --line-light: #dddad2;
+  --ink-light: #0f1114;
+  --ink-light-muted: #525860;
+
+  /* Primary Monochrome Pills (High-Contrast Inverted) */
+  --cta-dark-bg: #f3f2ee;
+  --cta-dark-bg-hover: #ffffff;
+  --cta-dark-ink: #07080a;
+  --cta-light-bg: #0a0b0e;
+  --cta-light-ink: #f3f2ee;
+
+  /* Semantic Telemetry Accents */
+  --accent-jade-dark: #20c997;
+  --accent-jade-bright: #2ed8a7;
+  --accent-jade-light: #0b7a5c;
+  --signal-vermilion-dark: #ff5436;
+  --signal-vermilion-light: #c93b21;
+
+  /* Hero Spectral Metallic Gradient (Anodized Titanium -> Optical Jade) */
+  --grad-spectral: linear-gradient(90deg, #e6eaef 0%, #c6ece0 52%, #2ed8a7 100%);
+
+  /* Layout & Spacing */
+  --container-max: 1180px;
+  --nav-height: 56px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-dark);
+  color: var(--ink-dark);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-dark);
+  color: var(--ink-dark);
+  line-height: 1.55;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-jade-dark);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 999;
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--cta-dark-bg);
+  color: var(--cta-dark-ink);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
